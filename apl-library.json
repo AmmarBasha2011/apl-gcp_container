@@ -1,0 +1,20 @@
+{
+  "name": "gcp_container",
+  "package": "google-cloud-container",
+  "version": "1.0.0",
+  "title": "مكتبة gcp_container — جوجل كوبرنيتس للغة APL",
+  "description": "جوجل كوبرنيتس. كلمات عربية للغة APL تلف حزمة google.cloud.container_v1.",
+  "entry": "gcp_container_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "google-cloud-container"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gcp_container"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gcp_container"
+}
