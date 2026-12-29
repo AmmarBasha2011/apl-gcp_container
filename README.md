@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة gcp_container للغة APL
 
 جوجل كوبرنيتس. كلمات عربية للغة APL تلف حزمة Python الحقيقية `google.cloud.container_v1`.
